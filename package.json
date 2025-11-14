@@ -1,0 +1,26 @@
+{
+  "name": "@subsquid/borsh",
+  "version": "0.3.0",
+  "description": "Borsh encoder/decoder",
+  "license": "GPL-3.0-or-later",
+  "repository": "git@github.com:subsquid/squid.git",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "src"
+  ],
+  "scripts": {
+    "build": "rimraf -rf lib && tsc"
+  },
+  "dependencies": {
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.18.14",
+    "rimraf": "^6.1.0",
+    "typescript": "~5.5.4"
+  }
+}

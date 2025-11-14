@@ -1,0 +1,20 @@
+import { Codec } from '../codec';
+import { Base58Bytes } from '../type-util';
+export declare const unit: Codec<undefined>;
+export declare const bool: Codec<boolean>;
+export declare const f32: Codec<number>;
+export declare const f64: Codec<number>;
+export declare const u8: Codec<number>;
+export declare const i8: Codec<number>;
+export declare const u16: Codec<number>;
+export declare const i16: Codec<number>;
+export declare const u32: Codec<number>;
+export declare const i32: Codec<number>;
+export declare const u64: Codec<bigint>;
+export declare const i64: Codec<bigint>;
+export declare const u128: Codec<bigint>;
+export declare const i128: Codec<bigint>;
+export declare const binary: Codec<Uint8Array>;
+export declare const string: Codec<string>;
+export declare const address: Codec<Base58Bytes>;
+//# sourceMappingURL=primitives.d.ts.map
